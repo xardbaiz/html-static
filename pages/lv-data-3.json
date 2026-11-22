@@ -1,0 +1,1080 @@
+{
+  "last_updated": "22.11.2026",
+  "module_info": "По состоянию на конец Модуля №15",
+  "categories": [
+    {
+      "name": "Глаголы",
+      "icon": "directions_run",
+      "items": [
+        {
+          "icon": "🍲",
+          "word": "vārīt",
+          "translation": "варить",
+          "example": "Mamma vāra zupu."
+        },
+        {
+          "icon": "💭",
+          "word": "gribēt",
+          "translation": "хотеть",
+          "example": "Es gribu siltu tēju."
+        },
+        {
+          "icon": "🌟",
+          "word": "vēlēties",
+          "translation": "желать",
+          "example": "Es vēlos saldu kafiju."
+        },
+        {
+          "icon": "😋",
+          "word": "garšot",
+          "translation": "нравиться (о вкусе)",
+          "example": "Man garšo svaigas ogas."
+        },
+        {
+          "icon": "📅",
+          "word": "rezervēt",
+          "translation": "резервировать / бронировать",
+          "example": "Mēs rezervējam galdiņu vakaram."
+        },
+        {
+          "icon": "🤔",
+          "word": "izvēlēties",
+          "translation": "выбирать",
+          "example": "Es izvēlos ābolu."
+        },
+        {
+          "icon": "🤝",
+          "word": "piedāvāt",
+          "translation": "предлагать",
+          "example": "Viesmīlis piedāvā ēdienkarti."
+        },
+        {
+          "icon": "📝",
+          "word": "pasūtīt",
+          "translation": "заказывать",
+          "example": "Es pasūtu kafiju."
+        },
+        {
+          "icon": "🔙",
+          "word": "atgriezties",
+          "translation": "возвращаться",
+          "example": "Mēs atgriezīsimies vakarā."
+        },
+        {
+          "icon": "📦",
+          "word": "atnest",
+          "translation": "приносить",
+          "example": "Viesmīlis atnes kafiju."
+        },
+        {
+          "icon": "🎒",
+          "word": "nest",
+          "translation": "нести",
+          "example": "Es nesu smagu somu."
+        },
+        {
+          "icon": "💡",
+          "word": "ieteikt",
+          "translation": "советовать / рекомендовать",
+          "example": "Es iesaku šo ēdienu."
+        },
+        {
+          "icon": "👍",
+          "word": "rekomendēt",
+          "translation": "рекомендовать",
+          "example": "Pavārs rekomendē zivju zupu."
+        },
+        {
+          "icon": "💬",
+          "word": "teikt",
+          "translation": "говорить / сказать",
+          "example": "Es teicu paldies."
+        },
+        {
+          "icon": "🗣️",
+          "word": "pateikt",
+          "translation": "сказать / передать",
+          "example": "Lūdzu, pasakiet savu vārdu."
+        },
+        {
+          "icon": "⏳",
+          "word": "gaidīt",
+          "translation": "ждать",
+          "example": "Mēs gaidām viesmīli."
+        },
+        {
+          "icon": "💳",
+          "word": "samaksāt",
+          "translation": "оплатить / заплатить",
+          "example": "Es samaksāju par kafiju."
+        },
+        {
+          "icon": "✋",
+          "word": "paturēt",
+          "translation": "оставлять / удерживать",
+          "example": "Es paturu tavu grāmatu."
+        },
+        {
+          "icon": "🔥",
+          "word": "uzsildīt",
+          "translation": "подогреть",
+          "example": "Lūdzu, uzsildiet zupu."
+        },
+        {
+          "icon": "🕯️",
+          "word": "degt",
+          "translation": "гореть",
+          "example": "Svece deg uz galda."
+        }
+      ]
+    },
+    {
+      "name": "Еда и напитки",
+      "icon": "restaurant",
+      "items": [
+        {
+          "icon": "🥓",
+          "word": "speķis",
+          "translation": "сало / шпик",
+          "example": "Vecmāmiņa cep speķi."
+        },
+        {
+          "icon": "🫒",
+          "word": "eļļa / olīveļļa",
+          "translation": "растительное масло / оливковое масло",
+          "example": "Virtuvē ir eļļa un olīveļļa."
+        },
+        {
+          "icon": "🥣",
+          "word": "milti",
+          "translation": "мука",
+          "example": "Skapī stāv milti."
+        },
+        {
+          "icon": "🌾",
+          "word": "auzu pārslas / auzas / pārslas",
+          "translation": "овсяные хлопья / овёс / хлопья",
+          "example": "No rīta ēdu auzu pārslas."
+        },
+        {
+          "icon": "🌻",
+          "word": "sēklas",
+          "translation": "семечки / семена",
+          "example": "Es ēdu ķirbja sēklas."
+        },
+        {
+          "icon": "🧂",
+          "word": "garšvielas",
+          "translation": "специи / приправы",
+          "example": "Zupā liek garšvielas."
+        },
+        {
+          "icon": "🍬",
+          "word": "cukurs",
+          "translation": "сахар",
+          "example": "Kafijā ir cukurs."
+        },
+        {
+          "icon": "🥫",
+          "word": "mērce / asa mērce",
+          "translation": "соус / острый соус",
+          "example": "Gaļai ir asa mērce."
+        },
+        {
+          "icon": "🧴",
+          "word": "etiķis",
+          "translation": "уксус",
+          "example": "Salātos liek etiķi."
+        },
+        {
+          "icon": "🥄",
+          "word": "sinepes",
+          "translation": "горчица",
+          "example": "Es ēdu desu ar sinepēm."
+        },
+        {
+          "icon": "🍞",
+          "word": "rupjmaize",
+          "translation": "ржаной хлеб",
+          "example": "Es pērku rupjmaizi."
+        },
+        {
+          "icon": "🥖",
+          "word": "saldskābmaize",
+          "translation": "кисло-сладкий хлеб",
+          "example": "Veikalā ir saldskābmaize."
+        },
+        {
+          "icon": "🌾",
+          "word": "pilngraudu maize",
+          "translation": "цельнозерновой хлеб",
+          "example": "Bērns ēd pilngraudu maizi."
+        },
+        {
+          "icon": "🌰",
+          "word": "grauds",
+          "translation": "зерно",
+          "example": "Katrs grauds ir mazs."
+        },
+        {
+          "icon": "🥐",
+          "word": "bulciņa",
+          "translation": "булочка",
+          "example": "Es ēdu saldu bulciņu."
+        },
+        {
+          "icon": "🥣",
+          "word": "mīkla",
+          "translation": "тесто",
+          "example": "Mīkla stāv uz galda."
+        },
+        {
+          "icon": "🧁",
+          "word": "smalkmaizītes",
+          "translation": "сдобные булочки / выпечка",
+          "example": "Mamma cep smalkmaizītes."
+        },
+        {
+          "icon": "🥪",
+          "word": "sviestmaize",
+          "translation": "бутерброд",
+          "example": "Es ņemu sviestmaizi līdzi."
+        },
+        {
+          "icon": "🍫",
+          "word": "šokolāde",
+          "translation": "шоколад",
+          "example": "Bērni mīl šokolādi."
+        },
+        {
+          "icon": "🥛",
+          "word": "augu piens",
+          "translation": "растительное молоко",
+          "example": "Es dzeru augu pienu."
+        },
+        {
+          "icon": "🫘",
+          "word": "soja",
+          "translation": "соя",
+          "example": "Soja ir augu produkts."
+        },
+        {
+          "icon": "🥛",
+          "word": "sojas piens",
+          "translation": "соевое молоко",
+          "example": "Kafijā ir sojas piens."
+        },
+        {
+          "icon": "🌰",
+          "word": "mandeles",
+          "translation": "миндаль",
+          "example": "Es ēdu mandeles."
+        },
+        {
+          "icon": "🥛",
+          "word": "mandeļu piens",
+          "translation": "миндальное молоко",
+          "example": "Viņa dzer mandeļu pienu."
+        },
+        {
+          "icon": "🥥",
+          "word": "kokosrieksts",
+          "translation": "кокос",
+          "example": "Kokosrieksts ir liels."
+        },
+        {
+          "icon": "🧀",
+          "word": "siers",
+          "translation": "сыр",
+          "example": "Uz galda ir siers."
+        },
+        {
+          "icon": "🧈",
+          "word": "sviests",
+          "translation": "сливочное масло",
+          "example": "Uz maizes liek sviestu."
+        },
+        {
+          "icon": "🥣",
+          "word": "biezpiens",
+          "translation": "творог",
+          "example": "No rīta ēdu biezpienu."
+        },
+        {
+          "icon": "🍦",
+          "word": "putukrējums",
+          "translation": "взбитые сливки",
+          "example": "Uz kūkas ir putukrējums."
+        },
+        {
+          "icon": "🥛",
+          "word": "jogurts",
+          "translation": "йогурт",
+          "example": "Bērns ēd jogurtu."
+        },
+        {
+          "icon": "🥛",
+          "word": "krējums",
+          "translation": "сметана",
+          "example": "Zupā liek krējumu."
+        },
+        {
+          "icon": "🍦",
+          "word": "saldais krējums",
+          "translation": "сливки",
+          "example": "Kafijā liek saldo krējumu."
+        },
+        {
+          "icon": "🥛",
+          "word": "iebiezināts piens",
+          "translation": "сгущённое молоко",
+          "example": "Kafijā ir iebiezināts piens."
+        },
+        {
+          "icon": "🍎",
+          "word": "augļi",
+          "translation": "фрукты",
+          "example": "Vasara ir augļu laiks."
+        },
+        {
+          "icon": "🍎",
+          "word": "ābols",
+          "translation": "яблоко",
+          "example": "Sarkans ābols ir salds."
+        },
+        {
+          "icon": "🍑",
+          "word": "persiks",
+          "translation": "персик",
+          "example": "Persiks ir sulīgs."
+        },
+        {
+          "icon": "🍐",
+          "word": "bumbieris",
+          "translation": "груша",
+          "example": "Dārzā aug bumbieris."
+        },
+        {
+          "icon": "🍉",
+          "word": "arbūzs",
+          "translation": "арбуз",
+          "example": "Vasarā ēdu arbūzu."
+        },
+        {
+          "icon": "🟣",
+          "word": "plūme",
+          "translation": "слива",
+          "example": "Plūme ir violeta."
+        },
+        {
+          "icon": "🍍",
+          "word": "ananass",
+          "translation": "ананас",
+          "example": "Ananass ir tropisks auglis."
+        },
+        {
+          "icon": "🍑",
+          "word": "aprikoze",
+          "translation": "абрикос",
+          "example": "Aprikoze ir oranža."
+        },
+        {
+          "icon": "🍊",
+          "word": "mandarīns",
+          "translation": "мандарин",
+          "example": "Ziemā pērk mandarīnus."
+        },
+        {
+          "icon": "🥝",
+          "word": "kivi",
+          "translation": "киви",
+          "example": "Kivi ir zaļš."
+        },
+        {
+          "icon": "🌿",
+          "word": "rabarbers",
+          "translation": "ревень",
+          "example": "Mamma cep rabarberu pīrāgu."
+        },
+        {
+          "icon": "🍏",
+          "word": "cidonija",
+          "translation": "цидония (хеномелес)",
+          "example": "Cidonija ir skāba."
+        },
+        {
+          "icon": "🍋",
+          "word": "citrons",
+          "translation": "лимон",
+          "example": "Tējā liek citronu."
+        },
+        {
+          "icon": "🍌",
+          "word": "banāns / banāni",
+          "translation": "банан / бананы",
+          "example": "Pērtiķis ēd banānu."
+        },
+        {
+          "icon": "🫐",
+          "word": "ogas",
+          "translation": "ягоды",
+          "example": "Mežā aug daudz ogu."
+        },
+        {
+          "icon": "🍓",
+          "word": "avenes",
+          "translation": "малина",
+          "example": "Dārzā aug avenes."
+        },
+        {
+          "icon": "⚫",
+          "word": "upenes",
+          "translation": "чёрная смородина",
+          "example": "Upenes ir melnas ogas."
+        },
+        {
+          "icon": "🔴",
+          "word": "jāņogas",
+          "translation": "красная смородина",
+          "example": "Jāņogas ir sarkanas."
+        },
+        {
+          "icon": "🔵",
+          "word": "mellenes",
+          "translation": "черника",
+          "example": "Mežā lasām mellenes."
+        },
+        {
+          "icon": "🟢",
+          "word": "ērkšķogas",
+          "translation": "крыжовник",
+          "example": "Ērkšķogas ir zaļas."
+        },
+        {
+          "icon": "🍇",
+          "word": "vīnogas",
+          "translation": "виноград",
+          "example": "Vīnogas ir saldas."
+        },
+        {
+          "icon": "🟥",
+          "word": "dzērvenes",
+          "translation": "клюква",
+          "example": "Dzērvenes aug purvā."
+        },
+        {
+          "icon": "🟠",
+          "word": "smiltsērkšķi",
+          "translation": "облепиха",
+          "example": "Smiltsērkšķi ir oranži."
+        },
+        {
+          "icon": "🔴",
+          "word": "brūklenes",
+          "translation": "брусника",
+          "example": "Brūklenes ir sarkanas."
+        },
+        {
+          "icon": "🟠",
+          "word": "pīlādži",
+          "translation": "рябина",
+          "example": "Pīlādži ir sarkani."
+        },
+        {
+          "icon": "🍒",
+          "word": "ķirši",
+          "translation": "вишня",
+          "example": "Ķirši ir gatavi."
+        },
+        {
+          "icon": "🍒",
+          "word": "saldie ķirši",
+          "translation": "черешня",
+          "example": "Saldie ķirši ir lieli."
+        },
+        {
+          "icon": "⚫",
+          "word": "aronijas",
+          "translation": "черноплодная рябина",
+          "example": "Aronijas ir melnas."
+        },
+        {
+          "icon": "🥬",
+          "word": "dārzeņi",
+          "translation": "овощи",
+          "example": "Dārzeņi ir veselīgi."
+        },
+        {
+          "icon": "🥕",
+          "word": "burkāni",
+          "translation": "морковь",
+          "example": "Trusis ēd burkānus."
+        },
+        {
+          "icon": "🍆",
+          "word": "baklažāns",
+          "translation": "баклажан",
+          "example": "Baklažāns ir violets."
+        },
+        {
+          "icon": "🎃",
+          "word": "ķirbis",
+          "translation": "тыква",
+          "example": "Ķirbis aug dārzā."
+        },
+        {
+          "icon": "🌽",
+          "word": "kukurūza",
+          "translation": "кукуруза",
+          "example": "Kukurūza ir dzeltena."
+        },
+        {
+          "icon": "🍅",
+          "word": "tomāti",
+          "translation": "помидоры",
+          "example": "Salātos liek tomātus."
+        },
+        {
+          "icon": "🥒",
+          "word": "gurķi",
+          "translation": "огурцы",
+          "example": "Gurķi ir zaļi."
+        },
+        {
+          "icon": "🥦",
+          "word": "brokoļi",
+          "translation": "брокколи",
+          "example": "Mēs vārām brokoļus."
+        },
+        {
+          "icon": "🫑",
+          "word": "paprika",
+          "translation": "паприка / перец",
+          "example": "Paprika ir salda."
+        },
+        {
+          "icon": "🥬",
+          "word": "kāposti",
+          "translation": "капуста",
+          "example": "Kāposti aug dārzā."
+        },
+        {
+          "icon": "🌿",
+          "word": "dilles",
+          "translation": "укроп",
+          "example": "Zupā liek dilles."
+        },
+        {
+          "icon": "🌿",
+          "word": "pētersīļi",
+          "translation": "петрушка",
+          "example": "Salātos liek pētersīļus."
+        },
+        {
+          "icon": "🧄",
+          "word": "ķiploks",
+          "translation": "чеснок",
+          "example": "Ķiploks ir ass."
+        },
+        {
+          "icon": "⚪",
+          "word": "puķkāposti",
+          "translation": "цветная капуста",
+          "example": "Puķkāposti ir balti."
+        },
+        {
+          "icon": "🌱",
+          "word": "loki",
+          "translation": "зелёный лук",
+          "example": "Loki ir zaļi."
+        },
+        {
+          "icon": "🟣",
+          "word": "biete",
+          "translation": "свёкла",
+          "example": "Biete ir sarkana."
+        },
+        {
+          "icon": "🟩",
+          "word": "cukīni",
+          "translation": "цукини",
+          "example": "Cukīni aug dārzā."
+        },
+        {
+          "icon": "🥒",
+          "word": "kabacis",
+          "translation": "кабачок",
+          "example": "Kabacis ir liels."
+        },
+        {
+          "icon": "🧅",
+          "word": "sīpols",
+          "translation": "репчатый лук",
+          "example": "Es griežu sīpolu."
+        },
+        {
+          "icon": "🥑",
+          "word": "avokado",
+          "translation": "авокадо",
+          "example": "Avokado ir zaļš."
+        },
+        {
+          "icon": "🥩",
+          "word": "liellopu gaļa",
+          "translation": "говядина",
+          "example": "Veikalā pērku liellopu gaļu."
+        },
+        {
+          "icon": "🍖",
+          "word": "jēra gaļa",
+          "translation": "баранина",
+          "example": "Svētkos ēdam jēra gaļu."
+        },
+        {
+          "icon": "🥩",
+          "word": "teļa gaļa",
+          "translation": "телятина",
+          "example": "Teļa gaļa ir maiga."
+        },
+        {
+          "icon": "🦌",
+          "word": "brieža gaļa",
+          "translation": "оленина",
+          "example": "Restorānā pasniedz brieža gaļu."
+        },
+        {
+          "icon": "🐤",
+          "word": "cālis",
+          "translation": "цыплёнок",
+          "example": "Cālis ir mazs."
+        },
+        {
+          "icon": "🦃",
+          "word": "tītars",
+          "translation": "индюк / индюшка",
+          "example": "Tītars ir liels."
+        },
+        {
+          "icon": "🦆",
+          "word": "pīle",
+          "translation": "утка",
+          "example": "Pīle peld dīķī."
+        },
+        {
+          "icon": "🍢",
+          "word": "cīsiņi",
+          "translation": "сосиски",
+          "example": "Bērni mīl cīsiņus."
+        },
+        {
+          "icon": "🌭",
+          "word": "desa",
+          "translation": "колбаса",
+          "example": "Es ēdu desu ar maizi."
+        },
+        {
+          "icon": "🍖",
+          "word": "šķiņķis",
+          "translation": "ветчина",
+          "example": "Sviestmaizē ir šķiņķis."
+        },
+        {
+          "icon": "🍗",
+          "word": "spārniņi",
+          "translation": "крылышки",
+          "example": "Restorānā pasniedz vistas spārniņus."
+        },
+        {
+          "icon": "🍗",
+          "word": "kājiņa",
+          "translation": "ножка",
+          "example": "Vista kājiņa ir garšīga."
+        },
+        {
+          "icon": "🥩",
+          "word": "fileja",
+          "translation": "филе",
+          "example": "Fileja ir bez kauliem."
+        },
+        {
+          "icon": "🫀",
+          "word": "aknas",
+          "translation": "печень",
+          "example": "Aknas ir veselīgas."
+        },
+        {
+          "icon": "🦐",
+          "word": "jūras veltes",
+          "translation": "морепродукты",
+          "example": "Restorānā ir jūras veltes."
+        },
+        {
+          "icon": "🐟",
+          "word": "lasis",
+          "translation": "лосось",
+          "example": "Lasis ir rozā zivs."
+        },
+        {
+          "icon": "🦐",
+          "word": "garneles",
+          "translation": "креветки",
+          "example": "Es ēdu garneles."
+        },
+        {
+          "icon": "🦪",
+          "word": "austeres",
+          "translation": "устрицы",
+          "example": "Austeres ir dārgas."
+        },
+        {
+          "icon": "🐟",
+          "word": "tuncis",
+          "translation": "тунец",
+          "example": "Tuncis dzīvo jūrā."
+        },
+        {
+          "icon": "🐟",
+          "word": "siļķe",
+          "translation": "сельдь",
+          "example": "Siļķe ir sālīta."
+        },
+        {
+          "icon": "🐟",
+          "word": "ķilavas",
+          "translation": "килька",
+          "example": "Ķilavas ir mazas zivis."
+        },
+        {
+          "icon": "🐟",
+          "word": "zutis",
+          "translation": "угорь",
+          "example": "Zutis ir gara zivs."
+        },
+        {
+          "icon": "🐙",
+          "word": "astoņkājis",
+          "translation": "осьминог",
+          "example": "Astoņkājis dzīvo jūrā."
+        },
+        {
+          "icon": "🐟",
+          "word": "menca",
+          "translation": "треска",
+          "example": "Menca ir garšīga zivs."
+        },
+        {
+          "icon": "🐟",
+          "word": "šprotes",
+          "translation": "шпроты",
+          "example": "Uz maizes liek šprotes."
+        },
+        {
+          "icon": "🐟",
+          "word": "līdaka",
+          "translation": "щука",
+          "example": "Līdaka dzīvo ezerā."
+        },
+        {
+          "icon": "🦑",
+          "word": "kalmārs",
+          "translation": "кальмар",
+          "example": "Kalmārs dzīvo okeānā."
+        },
+        {
+          "icon": "🐟",
+          "word": "nēģi",
+          "translation": "миноги",
+          "example": "Nēģi ir interesantas zivis."
+        },
+        {
+          "icon": "🐟",
+          "word": "zandarts",
+          "translation": "судак",
+          "example": "Zandarts ir plēsīga zivs."
+        },
+        {
+          "icon": "🌾",
+          "word": "graudaugi",
+          "translation": "зерновые культуры / крупы",
+          "example": "Graudaugi ir veselīgi."
+        },
+        {
+          "icon": "🍚",
+          "word": "rīsi",
+          "translation": "рис",
+          "example": "Es ēdu rīsus."
+        },
+        {
+          "icon": "🫘",
+          "word": "lēcas",
+          "translation": "чечевица",
+          "example": "Zupā liek lēcas."
+        },
+        {
+          "icon": "🍝",
+          "word": "makaroni",
+          "translation": "макароны",
+          "example": "Bērni ēd makaronus."
+        },
+        {
+          "icon": "🫘",
+          "word": "turku zirņi",
+          "translation": "нут",
+          "example": "Turku zirņi ir dzelteni."
+        },
+        {
+          "icon": "🫘",
+          "word": "pupiņas",
+          "translation": "фасоль",
+          "example": "Pupiņas aug dārzā."
+        },
+        {
+          "icon": "🥤",
+          "word": "dzēriens",
+          "translation": "напиток",
+          "example": "Ūdens ir veselīgs dzēriens."
+        },
+        {
+          "icon": "🧃",
+          "word": "sula / svaigi spiesta sula",
+          "translation": "сок / свежевыжатый сок",
+          "example": "Es dzeru svaigi spiestu sulu."
+        },
+        {
+          "icon": "💧",
+          "word": "minerālūdens",
+          "translation": "минеральная вода",
+          "example": "Es pērku minerālūdeni."
+        },
+        {
+          "icon": "🥤",
+          "word": "limonāde",
+          "translation": "лимонад",
+          "example": "Bērni dzer limonādi."
+        },
+        {
+          "icon": "🍷",
+          "word": "vīns / sarkanvīns / baltvīns",
+          "translation": "вино / красное вино / белое вино",
+          "example": "Mēs dzeram sarkanvīnu."
+        },
+        {
+          "icon": "🍺",
+          "word": "alus",
+          "translation": "пиво",
+          "example": "Tētis dzer alu."
+        },
+        {
+          "icon": "🍾",
+          "word": "šampanietis",
+          "translation": "шампанское",
+          "example": "Svētkos dzeram šampanieti."
+        },
+        {
+          "icon": "🥃",
+          "word": "viskijs",
+          "translation": "виски",
+          "example": "Viņš dzer viskiju."
+        },
+        {
+          "icon": "🍸",
+          "word": "vodka / degvīns / šņabis",
+          "translation": "водка",
+          "example": "Degvīns ir stiprs."
+        },
+        {
+          "icon": "🍸",
+          "word": "alkohols",
+          "translation": "алкоголь",
+          "example": "Alkohols ir kaitīgs."
+        },
+        {
+          "icon": "📋",
+          "word": "ēdienkarte",
+          "translation": "меню",
+          "example": "Viesmīlis atnes ēdienkarti."
+        },
+        {
+          "icon": "🍽️",
+          "word": "ēdiens",
+          "translation": "еда / блюдо",
+          "example": "Šis ēdiens ir garšīgs."
+        },
+        {
+          "icon": "💵",
+          "word": "skaidra nauda",
+          "translation": "наличные деньги",
+          "example": "Es maksāju ar skaidru naudu."
+        },
+        {
+          "icon": "🧾",
+          "word": "čeks",
+          "translation": "чек",
+          "example": "Lūdzu, iedodiet čeku."
+        },
+        {
+          "icon": "📄",
+          "word": "rēķins",
+          "translation": "счёт",
+          "example": "Lūdzu, iedodiet rēķinu."
+        },
+        {
+          "icon": "💰",
+          "word": "atlikums",
+          "translation": "сдача / остаток",
+          "example": "Lūdzu, iedodiet atlikumu."
+        },
+        {
+          "icon": "☕",
+          "word": "kapučīno",
+          "translation": "капучино",
+          "example": "Es pasūtu kapučīno."
+        },
+        {
+          "icon": "🥫",
+          "word": "salsa",
+          "translation": "сальса",
+          "example": "Es ēdu čipsus ar salsu."
+        }
+      ]
+    },
+    {
+      "name": "Дом и быт",
+      "icon": "home",
+      "items": [
+        {
+          "icon": "🍳",
+          "word": "panna",
+          "translation": "сковорода",
+          "example": "Uz plīts stāv panna."
+        },
+        {
+          "icon": "🪑",
+          "word": "galdiņš",
+          "translation": "столик",
+          "example": "Mēs sēžam pie galdiņa."
+        },
+        {
+          "icon": "🛍️",
+          "word": "maisiņš",
+          "translation": "пакет / мешочек",
+          "example": "Es pērku maisiņu."
+        },
+        {
+          "icon": "🧥",
+          "word": "kažoks",
+          "translation": "шуба",
+          "example": "Ziemā valkāju kažoku."
+        },
+        {
+          "icon": "🖼️",
+          "word": "portrets",
+          "translation": "портрет",
+          "example": "Sienā karājas portrets."
+        },
+        {
+          "icon": "🎹",
+          "word": "klavieres",
+          "translation": "пианино / клавиши",
+          "example": "Māsa spēlē klavieres."
+        }
+      ]
+    },
+    {
+      "name": "Животные и природа",
+      "icon": "pets",
+      "items": [
+        {
+          "icon": "🐭",
+          "word": "pele",
+          "translation": "мышь",
+          "example": "Kaķis ķer peli."
+        },
+        {
+          "icon": "🌱",
+          "word": "zāle",
+          "translation": "трава",
+          "example": "Zāle ir zaļa."
+        },
+        {
+          "icon": "🐖",
+          "word": "cūka",
+          "translation": "свинья",
+          "example": "Cūka dzīvo fermā."
+        },
+        {
+          "icon": "🐂",
+          "word": "liellops",
+          "translation": "бык",
+          "example": "Liellops stāv pļavā."
+        },
+        {
+          "icon": "🐑",
+          "word": "jērs",
+          "translation": "ягнёнок",
+          "example": "Jērs dzīvo fermā."
+        },
+        {
+          "icon": "🐄",
+          "word": "teļš",
+          "translation": "телёнок",
+          "example": "Teļš dzer pienu."
+        }
+      ]
+    },
+    {
+      "name": "Семья и люди",
+      "icon": "group",
+      "items": [
+        {
+          "icon": "👤",
+          "word": "persona",
+          "translation": "персона / человек",
+          "example": "Pie galda sēž viena persona."
+        }
+      ]
+    },
+    {
+      "name": "Профессии",
+      "icon": "work",
+      "items": [
+        {
+          "icon": "📈",
+          "word": "ekonomika",
+          "translation": "экономика",
+          "example": "Viņš studē ekonomiku."
+        }
+      ]
+    },
+    {
+      "name": "Местоимения и фразы",
+      "icon": "chat",
+      "items": [
+        {
+          "icon": "🔀",
+          "word": "atsevišķi",
+          "translation": "отдельно / раздельно",
+          "example": "Lūdzu, rēķinu atsevišķi."
+        }
+      ]
+    },
+    {
+      "name": "Прилагательные",
+      "icon": "spellcheck",
+      "items": [
+        {
+          "name": "Качества и свойства",
+          "icon": "emoji_objects",
+          "items": [
+            {
+              "icon": "💡",
+              "word": "skaidrs",
+              "translation": "ясный / понятный",
+              "example": "Vai viss ir skaidrs?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
