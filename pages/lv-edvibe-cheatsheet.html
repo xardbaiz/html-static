@@ -27,6 +27,7 @@
 
         nav.nav-extended {
             height: auto !important;
+            overflow: visible !important;
         }
 
         .nav-header {
@@ -42,6 +43,74 @@
             padding: 0 10px;
         }
 
+        .nav-header-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px 14px;
+            flex-wrap: wrap;
+        }
+
+        .nav-header-text {
+            min-width: 0;
+            flex: 1 1 220px;
+        }
+
+        /* Поиск в верхней панели */
+        .nav-search {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            flex: 1 1 240px;
+            max-width: 460px;
+            min-width: 150px;
+            height: 36px;
+            padding: 0 12px;
+            border-radius: 18px;
+            background-color: rgba(255, 255, 255, 0.16);
+            transition: background-color 0.2s ease;
+        }
+
+        .nav-search:focus-within {
+            background-color: rgba(255, 255, 255, 0.26);
+        }
+
+        .nav-search i.material-icons {
+            display: inline-block;
+            height: auto;
+            line-height: 1;
+            font-size: 1.15rem;
+            color: rgba(255, 255, 255, 0.85);
+        }
+
+        .nav-search input[type=text] {
+            width: 100%;
+            height: 100% !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            border: 0 !important;
+            border-bottom: 0 !important;
+            border-radius: 0;
+            box-shadow: none !important;
+            background: transparent !important;
+            color: #fff;
+            font-family: inherit;
+            font-size: 0.9rem !important;
+            line-height: 1.2;
+            box-sizing: border-box;
+        }
+
+        .nav-search input[type=text]:focus {
+            outline: none;
+            box-shadow: none !important;
+            border-bottom: 0 !important;
+        }
+
+        .nav-search input[type=text]::placeholder {
+            color: rgba(255, 255, 255, 0.7);
+            opacity: 1;
+        }
+
         .brand-title {
             font-size: 1.2rem;
             font-weight: 500;
@@ -52,6 +121,13 @@
             flex-wrap: wrap;
         }
 
+        .brand-title i.material-icons {
+            display: inline-block;
+            height: auto;
+            line-height: 1;
+            font-size: 1.4rem;
+        }
+
         .subtitle-info {
             font-size: 0.85rem;
             color: rgba(255, 255, 255, 0.85);
@@ -60,14 +136,121 @@
             margin-top: 2px;
         }
 
-        .nav-content {
-            height: auto !important;
-            position: relative !important;
+        /* Плавающая панель категорий (в свёрнутом виде — справа вверху) */
+        .cat-dock {
+            position: relative;
+            margin-left: auto;
+            flex: 0 0 auto;
+            align-self: flex-start;
+            max-width: 100%;
         }
 
-        /* Кнопка свёрнутого меню вкладок для мобильных устройств */
-        .tabs-toggle-btn {
+        .cat-dock-toggle {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            border: 0;
+            padding: 7px 12px;
+            border-radius: 18px;
+            background-color: rgba(255, 255, 255, 0.18);
+            color: #fff;
+            font-family: inherit;
+            font-size: 0.85rem;
+            font-weight: 500;
+            line-height: 1.2;
+            cursor: pointer;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+            max-width: 100%;
+        }
+
+        .cat-dock-toggle:hover,
+        .cat-dock.open .cat-dock-toggle {
+            background-color: #ff9800;
+        }
+
+        .cat-dock-toggle i.material-icons {
+            display: inline-block;
+            height: auto;
+            line-height: 1;
+            font-size: 1.15rem;
+        }
+
+        .cat-dock-close i.material-icons {
+            display: inline-block;
+            height: auto;
+            line-height: 1;
+            font-size: 1.1rem;
+        }
+
+        .cat-dock-toggle #active-tab-label {
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            max-width: 44vw;
+        }
+
+        .cat-dock-chevron {
+            transition: transform 0.2s ease;
+        }
+
+        .cat-dock.open .cat-dock-chevron {
+            transform: rotate(180deg);
+        }
+
+        .cat-dock-panel {
             display: none;
+            position: absolute;
+            top: calc(100% + 8px);
+            right: 0;
+            z-index: 1200;
+            padding: 8px 12px 12px 12px;
+            width: min(520px, calc(100vw - 24px));
+            max-height: 65vh;
+            overflow-y: auto;
+            border-radius: 10px;
+            background-color: #283593;
+            box-shadow: 0 10px 26px rgba(0, 0, 0, 0.32);
+        }
+
+        .cat-dock.open .cat-dock-panel {
+            display: block;
+        }
+
+        .cat-dock-panel-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 6px;
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 0.78rem;
+            font-weight: 600;
+            letter-spacing: 0.03em;
+            text-transform: uppercase;
+        }
+
+        .cat-dock-close {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 26px;
+            height: 26px;
+            padding: 0;
+            border: 0;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.14);
+            color: #fff;
+            cursor: pointer;
+        }
+
+        .cat-dock-close i.material-icons {
+            display: inline-block;
+            height: auto;
+            line-height: 1;
+            font-size: 1.1rem;
+        }
+
+        .cat-dock-close:hover {
+            background-color: rgba(255, 255, 255, 0.28);
         }
 
         /* Стили для табов */
@@ -77,7 +260,7 @@
             height: auto;
             overflow-x: visible;
             gap: 6px 8px;
-            padding: 4px 0 10px 0;
+            padding: 0;
         }
 
         .tabs.tabs-transparent .tab {
@@ -112,24 +295,26 @@
         }
 
         .tabs.tabs-transparent .tab a i.material-icons {
+            display: inline-block;
             margin-right: 6px;
+            height: auto;
             font-size: 1.15rem;
-            line-height: inherit;
+            line-height: 1;
         }
 
         .tabs .indicator {
             display: none !important;
         }
 
-        .search-card {
-            margin-top: 20px;
-            margin-bottom: 25px;
-            border-radius: 8px;
+        /* Контент начинается сразу под закреплённой панелью */
+        .container {
+            padding-top: 8px;
+            padding-bottom: 24px;
         }
 
         .tab-content {
-            padding-top: 10px;
-            padding-bottom: 40px;
+            padding-top: 0;
+            padding-bottom: 20px;
         }
 
         .word-badge {
@@ -182,20 +367,33 @@
             display: flex;
             align-items: center;
             gap: 10px;
-            margin-bottom: 15px;
+            margin: 0 0 6px 0;
             color: #1a237e;
             font-weight: 500;
+            line-height: 1.2;
+        }
+
+        /* Компактная карточка категории: минимум отступов до таблицы */
+        .tab-content .card-panel {
+            padding: 10px 14px 12px 14px;
+            margin: 0;
+        }
+
+        .tab-content .card-panel > p.grey-text {
+            margin: 0 0 6px 0;
+            font-size: 0.9rem;
         }
 
         /* Подкатегория: тема внутри вкладки (напр. «Прилагательные» → «Цвета») */
         .subcat-block {
-            margin-top: 22px;
-            padding-top: 4px;
+            margin-top: 14px;
+            padding-top: 0;
             border-top: 1px dashed #c5cae9;
         }
 
         .subcat-block:first-of-type {
-            margin-top: 8px;
+            margin-top: 0;
+            padding-top: 0;
             border-top: none;
         }
 
@@ -241,42 +439,6 @@
 
         /* Мобильная адаптация: расположение элементов по строкам без горизонтального скролла */
         @media only screen and (max-width: 600px) {
-            .tabs-toggle-btn {
-                display: flex;
-                align-items: center;
-                justify-content: space-between;
-                background-color: rgba(255, 255, 255, 0.18);
-                padding: 6px 12px;
-                border-radius: 6px;
-                margin-top: 8px;
-                color: #fff;
-                font-weight: 500;
-                font-size: 0.88rem;
-                cursor: pointer;
-                user-select: none;
-            }
-
-            .tabs-toggle-btn .toggle-title {
-                display: flex;
-                align-items: center;
-                gap: 6px;
-                overflow: hidden;
-                text-overflow: ellipsis;
-                white-space: nowrap;
-            }
-
-            .tabs-toggle-btn .toggle-title i {
-                font-size: 1.1rem;
-            }
-
-            .nav-tabs-wrapper {
-                display: none;
-            }
-
-            .nav-tabs-wrapper.expanded {
-                display: block;
-            }
-
             .nav-container {
                 width: 100%;
                 padding: 0 8px;
@@ -288,6 +450,58 @@
 
             .subtitle-info {
                 font-size: 0.78rem;
+            }
+
+            .nav-header-top {
+                gap: 8px;
+            }
+
+            /* Мобильный: заголовок отдельной строкой, ниже — поиск и категории в одну */
+            .nav-header-text {
+                flex: 1 1 100%;
+            }
+
+            .nav-search {
+                flex: 1 1 auto;
+                order: 2;
+                max-width: none;
+                height: 34px;
+            }
+
+            .nav-search input[type=text] {
+                font-size: 0.85rem !important;
+            }
+
+            .cat-dock {
+                order: 3;
+                align-self: center;
+            }
+
+            .cat-dock-toggle {
+                padding: 6px 10px;
+                font-size: 0.8rem;
+            }
+
+            .cat-dock-toggle #active-tab-label {
+                max-width: 34vw;
+            }
+
+            .cat-dock-panel {
+                width: calc(100vw - 24px);
+                max-height: 60vh;
+            }
+
+            .tab-content .card-panel {
+                padding: 8px 10px 10px 10px;
+            }
+
+            .tab-content .card-panel-title {
+                gap: 8px;
+                font-size: 1.15rem;
+            }
+
+            .tab-content .card-panel-title i.material-icons {
+                font-size: 1.5rem;
             }
 
             .tabs.tabs-transparent {
@@ -396,41 +610,50 @@
 <nav class="nav-extended indigo darken-3 sticky-nav">
     <div class="nav-container">
         <div class="nav-header">
-            <div class="brand-title">
-                <i class="material-icons">translate</i>
-                <span>Латышский язык - Шпаргалка из словаря Edvibe</span>
-            </div>
-            <span class="subtitle-info" id="module-info-text">(Загрузка данных...)</span>
-
-            <!-- Мобильная плашка переключателя вкладок -->
-            <div class="tabs-toggle-btn" id="tabs-toggle-btn" onclick="toggleTabs()">
-                <div class="toggle-title">
-                    <i class="material-icons" id="active-tab-icon">apps</i>
-                    <span id="active-tab-label">Вкладка: Все</span>
+            <div class="nav-header-top">
+                <div class="nav-header-text">
+                    <div class="brand-title">
+                        <i class="material-icons">translate</i>
+                        <span>Латышский язык - Шпаргалка из словаря Edvibe</span>
+                    </div>
+                    <span class="subtitle-info" id="module-info-text">(Загрузка данных...)</span>
                 </div>
-                <i class="material-icons" id="tabs-toggle-icon">expand_more</i>
+
+                <!-- Поиск по словарю -->
+                <div class="nav-search">
+                    <i class="material-icons">search</i>
+                    <input autocomplete="off" id="word_search" onkeyup="filterWords()"
+                           placeholder="Поиск слова (латышский или русский)..." type="text">
+                </div>
+
+                <!-- Сворачиваемая плавающая панель категорий -->
+                <div class="cat-dock" id="cat-dock">
+                    <button class="cat-dock-toggle" id="cat-dock-toggle" onclick="toggleCategoryDock()"
+                            title="Показать/скрыть список категорий" type="button">
+                        <i class="material-icons" id="active-tab-icon">apps</i>
+                        <span id="active-tab-label">Все</span>
+                        <i class="material-icons cat-dock-chevron">expand_more</i>
+                    </button>
+                    <div class="cat-dock-panel">
+                        <div class="cat-dock-panel-head">
+                            <span>Категории</span>
+                            <button class="cat-dock-close" onclick="closeCategoryDock()" title="Свернуть" type="button">
+                                <i class="material-icons">close</i>
+                            </button>
+                        </div>
+                        <div class="nav-tabs-wrapper" id="nav-tabs-wrapper">
+                            <ul class="tabs tabs-transparent" id="tabs-header-list">
+                                <!-- Вкладки генерируются динамически -->
+                            </ul>
+                        </div>
+                    </div>
+                </div>
             </div>
-        </div>
-        <div class="nav-content nav-tabs-wrapper" id="nav-tabs-wrapper">
-            <ul class="tabs tabs-transparent" id="tabs-header-list">
-                <!-- Вкладки генерируются динамически -->
-            </ul>
         </div>
     </div>
 </nav>
 
 <div class="container">
-
-    <!-- Search Input Bar -->
-    <div class="card search-card z-depth-1">
-        <div class="card-content" style="padding: 15px 20px;">
-            <div class="input-field" style="margin: 0;">
-                <i class="material-icons prefix color-indigo">search</i>
-                <input id="word_search" onkeyup="filterWords()" placeholder="Быстрый поиск слова (на латышском или русском)..."
-                       type="text">
-            </div>
-        </div>
-    </div>
 
     <!-- Container for dynamic tab content -->
     <div id="tabs-content-container">
@@ -476,14 +699,15 @@
         }
     }
 
-    function toggleTabs() {
-        const wrapper = document.getElementById('nav-tabs-wrapper');
-        const toggleIcon = document.getElementById('tabs-toggle-icon');
-        if (!wrapper) return;
-        wrapper.classList.toggle('expanded');
-        if (toggleIcon) {
-            toggleIcon.textContent = wrapper.classList.contains('expanded') ? 'expand_less' : 'expand_more';
-        }
+    function toggleCategoryDock() {
+        const dock = document.getElementById('cat-dock');
+        if (!dock) return;
+        dock.classList.toggle('open');
+    }
+
+    function closeCategoryDock() {
+        const dock = document.getElementById('cat-dock');
+        if (dock) dock.classList.remove('open');
     }
 
     function setupTabsToggle() {
@@ -494,27 +718,40 @@
             const link = e.target.closest('a');
             if (!link) return;
 
-            const iconElem = link.querySelector('i.material-icons');
-            const iconText = iconElem ? iconElem.textContent.trim() : 'apps';
+            updateActiveTabLabel(link);
+            closeCategoryDock();
+        });
 
-            let labelText = link.textContent.trim();
-            if (iconElem) {
-                labelText = labelText.replace(iconElem.textContent.trim(), '').trim();
-            }
-
-            const activeIconElem = document.getElementById('active-tab-icon');
-            const activeLabelElem = document.getElementById('active-tab-label');
-
-            if (activeIconElem) activeIconElem.textContent = iconText;
-            if (activeLabelElem) activeLabelElem.textContent = 'Вкладка: ' + labelText;
-
-            const wrapper = document.getElementById('nav-tabs-wrapper');
-            const toggleIcon = document.getElementById('tabs-toggle-icon');
-            if (wrapper && wrapper.classList.contains('expanded')) {
-                wrapper.classList.remove('expanded');
-                if (toggleIcon) toggleIcon.textContent = 'expand_more';
+        // Закрытие панели по клику вне её и по Esc
+        document.addEventListener('click', function (e) {
+            const dock = document.getElementById('cat-dock');
+            if (dock && dock.classList.contains('open') && !dock.contains(e.target)) {
+                closeCategoryDock();
             }
         });
+
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape') closeCategoryDock();
+        });
+    }
+
+    /** Показывает иконку и название активной категории в свёрнутой панели. */
+    function updateActiveTabLabel(link) {
+        const iconElem = link.querySelector('i.material-icons');
+        const iconText = iconElem ? iconElem.textContent.trim() : 'apps';
+
+        // Название — только текстовые узлы ссылки, без текста иконки
+        let labelText = '';
+        link.childNodes.forEach(function (node) {
+            if (node.nodeType === Node.TEXT_NODE) labelText += node.textContent;
+        });
+        labelText = labelText.trim();
+
+        const activeIconElem = document.getElementById('active-tab-icon');
+        const activeLabelElem = document.getElementById('active-tab-label');
+
+        if (activeIconElem) activeIconElem.textContent = iconText;
+        if (activeLabelElem) activeLabelElem.textContent = labelText;
     }
 
     /**
