@@ -1,0 +1,500 @@
+{
+  "last_updated": "06.12.2026",
+  "module_info": "По состоянию на конец Модуля №16",
+  "categories": [
+    {
+      "name": "Глаголы",
+      "icon": "directions_run",
+      "items": [
+        {
+          "icon": "💪",
+          "word": "varēt",
+          "translation": "мочь",
+          "example": "Es varu tev palīdzēt."
+        },
+        {
+          "icon": "👀",
+          "word": "redzēt",
+          "translation": "видеть",
+          "example": "Es redzu lielu suni."
+        },
+        {
+          "icon": "🍽️",
+          "word": "ēst",
+          "translation": "есть / кушать",
+          "example": "Bērns ēd putru."
+        },
+        {
+          "icon": "🥤",
+          "word": "dzert",
+          "translation": "пить",
+          "example": "Viņš dzer kafiju."
+        },
+        {
+          "icon": "✋",
+          "word": "ņemt",
+          "translation": "брать",
+          "example": "Ņem līdzi lietussargu."
+        },
+        {
+          "icon": "🛒",
+          "word": "pirkt",
+          "translation": "покупать",
+          "example": "Mēs pērkam maizi."
+        },
+        {
+          "icon": "🛍️",
+          "word": "nopirkt",
+          "translation": "купить",
+          "example": "Es nopirku jaunu kleitu."
+        },
+        {
+          "icon": "🚶",
+          "word": "iet",
+          "translation": "идти",
+          "example": "Es eju mājās."
+        },
+        {
+          "icon": "🚪",
+          "word": "aiziet",
+          "translation": "уходить",
+          "example": "Viņš aiziet no darba."
+        },
+        {
+          "icon": "🏃",
+          "word": "atnākt",
+          "translation": "приходить",
+          "example": "Lūdzu, atnāc rīt!"
+        },
+        {
+          "icon": "▶️",
+          "word": "sākt",
+          "translation": "начинать",
+          "example": "Mēs sākam stundu deviņos."
+        },
+        {
+          "icon": "🎬",
+          "word": "sākties",
+          "translation": "начинаться",
+          "example": "Filma sākas astoņos."
+        },
+        {
+          "icon": "🏁",
+          "word": "beigties",
+          "translation": "заканчиваться",
+          "example": "Stunda beidzas drīz."
+        },
+        {
+          "icon": "👁️",
+          "word": "skatīties",
+          "translation": "смотреть",
+          "example": "Bērni skatās multfilmu."
+        },
+        {
+          "icon": "🤲",
+          "word": "dot",
+          "translation": "давать",
+          "example": "Dod man, lūdzu, ūdeni."
+        },
+        {
+          "icon": "📞",
+          "word": "zvanīt",
+          "translation": "звонить",
+          "example": "Es zvanu mammai katru dienu."
+        },
+        {
+          "icon": "☎️",
+          "word": "piezvanīt",
+          "translation": "позвонить",
+          "example": "Piezvani man vakarā."
+        },
+        {
+          "icon": "❤️",
+          "word": "patikt",
+          "translation": "нравиться",
+          "example": "Man patīk šī grāmata."
+        },
+        {
+          "icon": "🧠",
+          "word": "saprast",
+          "translation": "понимать",
+          "example": "Es saprotu tavu jautājumu."
+        },
+        {
+          "icon": "💭",
+          "word": "atcerēties",
+          "translation": "помнить",
+          "example": "Es atceros mūsu ceļojumu."
+        },
+        {
+          "icon": "🤷",
+          "word": "aizmirst",
+          "translation": "забывать",
+          "example": "Neaizmirsti savas atslēgas!"
+        },
+        {
+          "icon": "🗣️",
+          "word": "saukt",
+          "translation": "называть / звать",
+          "example": "Kā viņu sauc?"
+        },
+        {
+          "icon": "🎁",
+          "word": "dāvināt",
+          "translation": "дарить",
+          "example": "Es dāvinu mammai puķes."
+        },
+        {
+          "icon": "🚗",
+          "word": "braukt",
+          "translation": "ехать",
+          "example": "Mēs braucam ar vilcienu."
+        },
+        {
+          "icon": "📍",
+          "word": "atrasties",
+          "translation": "находиться",
+          "example": "Veikals atrodas centrā."
+        },
+        {
+          "icon": "🏊",
+          "word": "peldēties",
+          "translation": "купаться / плавать",
+          "example": "Bērni peldas ezerā."
+        },
+        {
+          "icon": "📱",
+          "word": "sazināties",
+          "translation": "связываться / общаться",
+          "example": "Mēs sazināmies pa telefonu."
+        },
+        {
+          "icon": "🎤",
+          "word": "dziedāt",
+          "translation": "петь",
+          "example": "Viņa dzied skaistu dziesmu."
+        },
+        {
+          "icon": "😢",
+          "word": "raudāt",
+          "translation": "плакать",
+          "example": "Bērns raud skaļi."
+        },
+        {
+          "icon": "🫴",
+          "word": "dabūt",
+          "translation": "доставать / получать",
+          "example": "Kur tu dabūji šo naudu?"
+        }
+      ]
+    },
+    {
+      "name": "Еда и напитки",
+      "icon": "restaurant",
+      "items": [
+        {
+          "icon": "🍟",
+          "word": "frī kartupeļi",
+          "translation": "картофель фри",
+          "example": "Bērni grib frī kartupeļus."
+        },
+        {
+          "icon": "🥟",
+          "word": "speķa pīrādziņi",
+          "translation": "пирожки со шпиком",
+          "example": "Veikalā pārdod speķa pīrādziņus."
+        },
+        {
+          "icon": "🥪",
+          "word": "siermaize",
+          "translation": "бутерброд с сыром",
+          "example": "Es ēdu siermaizi brokastīs."
+        },
+        {
+          "icon": "🧀",
+          "word": "sieriņš",
+          "translation": "глазированный сырок",
+          "example": "Bērns ēd saldu sieriņu."
+        },
+        {
+          "icon": "🥛",
+          "word": "skābais krējums",
+          "translation": "сметана (кислые сливки)",
+          "example": "Zupā liek skābo krējumu."
+        },
+        {
+          "icon": "🍢",
+          "word": "šašliks",
+          "translation": "шашлык",
+          "example": "Vasarā mēs cepam šašliku."
+        },
+        {
+          "icon": "🍕",
+          "word": "pica",
+          "translation": "пицца",
+          "example": "Mēs pasūtījām lielu picu."
+        },
+        {
+          "icon": "🍔",
+          "word": "burgeri",
+          "translation": "бургеры",
+          "example": "Viņi ēd burgerus."
+        },
+        {
+          "icon": "🎂",
+          "word": "torte",
+          "translation": "торт",
+          "example": "Dzimšanas dienā mums ir torte."
+        },
+        {
+          "icon": "🍓",
+          "word": "meža zemenes",
+          "translation": "земляника",
+          "example": "Mežā aug saldas meža zemenes."
+        }
+      ]
+    },
+    {
+      "name": "Семья и люди",
+      "icon": "group",
+      "items": [
+        {
+          "icon": "👴",
+          "word": "opis",
+          "translation": "дедушка",
+          "example": "Opis dzīvo laukos."
+        },
+        {
+          "icon": "👴",
+          "word": "opītis",
+          "translation": "дедушка (уменьшительное)",
+          "example": "Opītis lasa avīzi."
+        },
+        {
+          "icon": "👵",
+          "word": "vecmāmuļa",
+          "translation": "бабушка (уменьшительное)",
+          "example": "Vecmāmuļa cep pīrāgus."
+        },
+        {
+          "icon": "👵",
+          "word": "oma",
+          "translation": "бабушка",
+          "example": "Oma nāk ciemos."
+        },
+        {
+          "icon": "👵",
+          "word": "omīte",
+          "translation": "бабушка (уменьшительное)",
+          "example": "Omīte mīl savus mazbērnus."
+        },
+        {
+          "icon": "👨",
+          "word": "tēvocis",
+          "translation": "дядя",
+          "example": "Mans tēvocis dzīvo Rīgā."
+        },
+        {
+          "icon": "👩",
+          "word": "krustmāte",
+          "translation": "крёстная",
+          "example": "Mana krustmāte atnāca svētkos."
+        },
+        {
+          "icon": "👦",
+          "word": "brāļa dēls",
+          "translation": "племянник (сын брата)",
+          "example": "Brāļa dēls mācās skolā."
+        },
+        {
+          "icon": "👦",
+          "word": "māsas dēls",
+          "translation": "племянник (сын сестры)",
+          "example": "Māsas dēls spēlē futbolu."
+        },
+        {
+          "icon": "👧",
+          "word": "brāļa meita",
+          "translation": "племянница (дочь брата)",
+          "example": "Brāļa meita dzied korī."
+        },
+        {
+          "icon": "👧",
+          "word": "māsas meita",
+          "translation": "племянница (дочь сестры)",
+          "example": "Māsas meita mācās lasīt."
+        },
+        {
+          "icon": "👩",
+          "word": "sievasmāte",
+          "translation": "тёща",
+          "example": "Sievasmāte cep kūku."
+        },
+        {
+          "icon": "👩",
+          "word": "vīramāte",
+          "translation": "свекровь",
+          "example": "Vīramāte mīl dārzu."
+        }
+      ]
+    },
+    {
+      "name": "Дом и быт",
+      "icon": "home",
+      "items": [
+        {
+          "icon": "🛍️",
+          "word": "ekomaisiņš",
+          "translation": "эко-пакет",
+          "example": "Es pērku ekomaisiņu."
+        },
+        {
+          "icon": "💳",
+          "word": "paldies karte",
+          "translation": "карта лояльности",
+          "example": "Es lietoju paldies karti."
+        },
+        {
+          "icon": "💳",
+          "word": "Rimi karte",
+          "translation": "карта Rimi",
+          "example": "Man ir Rimi karte."
+        },
+        {
+          "icon": "🏷️",
+          "word": "atlaide",
+          "translation": "скидка",
+          "example": "Šodien ir liela atlaide."
+        },
+        {
+          "icon": "💰",
+          "word": "cena",
+          "translation": "цена",
+          "example": "Šī cena ir pārāk augsta."
+        },
+        {
+          "icon": "📚",
+          "word": "tirāža",
+          "translation": "тираж",
+          "example": "Grāmatai ir maza tirāža."
+        },
+        {
+          "icon": "📢",
+          "word": "reklāma",
+          "translation": "реклама",
+          "example": "Veikalā skan skaļa reklāma."
+        },
+        {
+          "icon": "🎻",
+          "word": "orķestris",
+          "translation": "оркестр",
+          "example": "Orķestris spēlē skaistu mūziku."
+        },
+        {
+          "icon": "🕒",
+          "word": "darba laiks",
+          "translation": "режим работы",
+          "example": "Veikala darba laiks ir no deviņiem."
+        },
+        {
+          "icon": "👷",
+          "word": "darbinieks",
+          "translation": "работник",
+          "example": "Jauns darbinieks sāk rīt."
+        }
+      ]
+    },
+    {
+      "name": "Прилагательные",
+      "icon": "spellcheck",
+      "card_title": "Прилагательные",
+      "items": [
+        {
+          "name": "Качества и свойства",
+          "icon": "emoji_objects",
+          "card_title": "Качества и свойства",
+          "items": [
+            {
+              "icon": "🌶️",
+              "word": "ass",
+              "translation": "острый",
+              "example": "Šī mērce ir ļoti asa."
+            },
+            {
+              "icon": "🍬",
+              "word": "salds",
+              "translation": "сладкий",
+              "example": "Šis ēdiens ir pārāk salds."
+            },
+            {
+              "icon": "🍋",
+              "word": "skābs",
+              "translation": "кислый",
+              "example": "Citrons ir skābs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Местоимения и фразы",
+      "icon": "chat",
+      "items": [
+        {
+          "icon": "⏱️",
+          "word": "cik bieži?",
+          "translation": "как часто?",
+          "example": "Cik bieži tu sporto?"
+        },
+        {
+          "icon": "➡️",
+          "word": "uz turieni",
+          "translation": "туда",
+          "example": "Mēs braucam uz turieni."
+        },
+        {
+          "icon": "🚫",
+          "word": "nekur",
+          "translation": "никуда",
+          "example": "Es nekur neeju šodien."
+        },
+        {
+          "icon": "🕳️",
+          "word": "uz nekurieni",
+          "translation": "в никуда",
+          "example": "Šis ceļš ved uz nekurieni."
+        },
+        {
+          "icon": "⏳",
+          "word": "tūlīt atgriezīšos",
+          "translation": "сейчас вернусь",
+          "example": "Es tūlīt atgriezīšos pēc maizes."
+        },
+        {
+          "icon": "⏳",
+          "word": "tūlīt atnesīšu",
+          "translation": "сейчас принесу",
+          "example": "Es tūlīt atnesīšu tavu kafiju."
+        },
+        {
+          "icon": "😊",
+          "word": "labprāt",
+          "translation": "с удовольствием",
+          "example": "Es labprāt tev palīdzēšu."
+        },
+        {
+          "icon": "🎒",
+          "word": "līdzi",
+          "translation": "с собой",
+          "example": "Viņš grib iet līdzi."
+        },
+        {
+          "icon": "🍽️",
+          "word": "uz vietas",
+          "translation": "на месте",
+          "example": "Mēs ēdam uz vietas."
+        }
+      ]
+    }
+  ]
+}
